@@ -1,8 +1,6 @@
 # CHEDDAR
 
-<p align="center">
-  <img src="https://img.shields.io/badge/RECOMB_2027-ACCEPTED-16803c?style=for-the-badge" alt="Accepted at RECOMB 2027" width="324">
-</p>
+### Accepted at RECOMB 2027.
 
 Cyclic-peptide membrane permeability from solvent-dependent conformational ensembles.
 
