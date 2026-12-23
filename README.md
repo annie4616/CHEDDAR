@@ -1,5 +1,7 @@
 # CHEDDAR
 
+**Accepted at RECOMB 2027.**
+
 Cyclic-peptide membrane permeability from solvent-dependent conformational ensembles.
 
 Each peptide becomes two atom graphs, one per explicit-solvent MD ensemble (water and
